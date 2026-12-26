@@ -1,22 +1,22 @@
 # hsv-detect
 
-OpenCV kullanarak videolarda HSV renk uzayı + CLAHE kontrast eşitleme ve ikili aralık yöntemiyle siyah şerit/çizgi tespiti yapan Python betiği.
+Python script using OpenCV to detect black lines/lanes in videos via HSV color space, CLAHE contrast enhancement, and dual thresholding.
 
-## Dosyalar
+## Files
 
-- `1.py` — Şerit tespit betiği (trackbar ayarları ve kısayol tuşları destekli)
+- `1.py` — Line detection script with interactive trackbars and keyboard shortcuts
 
-## Kullanım
+## Usage
 
 ```bash
 pip install opencv-python numpy
 python3 1.py --video path/to/video.mp4 --show-mask --resize 640
 ```
 
-## Kısayollar
+## Shortcuts
 
-- `q` / `ESC`: Çıkış
-- `p`: Duraklat / Devam et
-- `s`: Ekran görüntüsü kaydet
-- `1` / `2` / `3`: Video içinde atla
-- `r`: Sıfırla
+- `q` / `ESC`: Quit
+- `p`: Pause / Resume
+- `s`: Save screenshot
+- `1` / `2` / `3`: Seek within video
+- `r`: Reset
